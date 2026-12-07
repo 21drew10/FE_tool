@@ -1,0 +1,3 @@
+numpy
+pyvista      # 3D view only; the BC logic itself needs just numpy
+pytest       # for the tests
